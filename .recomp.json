@@ -1,0 +1,51 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Bloody Roar II",
+  "wikidata": "Q2201095",
+  "system": "PS1",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SCUS-94424",
+    "sha1": "75a13364ae026fe555e9c666c7c3434e5b403cc8",
+    "crc32": "f5ec130a",
+    "size": 552729408
+  },
+  "project": "BloodyRoar2Recomp for Xbox (UWP port)",
+  "status": "playable",
+  "targets": [
+    "Xbox Series"
+  ],
+  "toolchain": "Psxrecomp",
+  "approach": "UWP port of a static recompilation made with PSXRecomp; on the console it draws with the CPU, not with the GPU.",
+  "started": "2026-10-19",
+  "maintainers": [
+    {
+      "name": "jajdp",
+      "link": "https://github.com/jajdp"
+    }
+  ],
+  "links": [
+    {
+      "label": "Original project",
+      "url": "https://github.com/novapowers0/BloodyRoar2Recomp"
+    },
+    {
+      "label": "Recompiler",
+      "url": "https://github.com/RetroPortingToolKit/psxrecomp"
+    }
+  ],
+  "help": [
+    "Hold 60 FPS on the busiest stages",
+    "Make it go on where it was when the console closes it in the background",
+    "Test it on an Xbox Series S"
+  ],
+  "tags": [
+    "xbox",
+    "uwp",
+    "dev-mode",
+    "fighting",
+    "widescreen"
+  ],
+  "notes": "This is a port: the recompilation is BloodyRoar2Recomp, by novapowers0. This repository has what the Xbox needs, as a recipe to build it, with no executables. On a Series X it is played with a controller, in 16:9, and it needs no PlayStation BIOS: it carries the free OpenBIOS. It runs at 60 FPS almost all the time and drops to 50-55 at the busiest moments. If the console closes it in the background, it starts over. Never tested on a Series S."
+}
